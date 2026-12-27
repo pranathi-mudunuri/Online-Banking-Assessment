@@ -1,0 +1,9 @@
+Test Case,Result,Duration,Screenshot,Date
+test_website_availability,PASS,2.11,,2026-12-23 11:24:28
+test_valid_login,PASS,2.25,,2026-12-23 11:24:33
+test_invalid_login,PASS,1.98,,2026-12-23 11:24:37
+test_account_overview,PASS,2.51,,2026-12-23 11:24:43
+test_account_balance,PASS,2.68,,2026-12-23 11:24:48
+test_transfer_page,PASS,2.11,,2026-12-23 11:24:52
+test_bill_payment_page,PASS,3.18,,2026-12-23 11:24:58
+test_logout,PASS,2.74,,2026-12-23 11:25:03

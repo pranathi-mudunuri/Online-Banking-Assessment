@@ -1,0 +1,29 @@
+==================================================================== test session starts =====================================================================
+platform win32 -- Python 3.13.14, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Admin\Documents\2411CS040176(SQT LAB)\lib\Scripts\python.exe
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.14', 'Platform': 'Windows-11-10.0.26100-SP0', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'html': '4.2.0', 'metadata': '3.1.1'}}
+rootdir: C:\Users\Admin\Documents\2411CS040176(SQT LAB)\Online Banking Assessment
+configfile: pytest.ini
+testpaths: .
+plugins: html-4.2.0, metadata-3.1.1
+collected 8 items                                                                                                                                             
+
+test_parabank.py::test_website_availability TC01: Website is accessible
+PASSED
+test_parabank.py::test_valid_login TC02: Valid login successful
+PASSED
+test_parabank.py::test_invalid_login TC03: Invalid login rejected
+PASSED
+test_parabank.py::test_account_overview TC04: Account overview displayed
+PASSED
+test_parabank.py::test_account_balance TC05: Account information is available
+PASSED
+test_parabank.py::test_transfer_page TC06: Transfer page displayed
+PASSED
+test_parabank.py::test_bill_payment_page TC07: Bill payment page displayed
+PASSED
+test_parabank.py::test_logout TC08: Logout successful
+PASSED
+
+----------- Generated html report: file:///C:/Users/Admin/Documents/2411CS040176%28SQT%20LAB%29/Online%20Banking%20Assessment/reports/report.html ------------
+===================================================================== 8 passed in 43.39s =====================================================================
